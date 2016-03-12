@@ -7,3 +7,9 @@
 
 **Network Daily Usage (X axis hidden) **
 ![Network Daily Usage](http://i.imgur.com/OBExjAR.png)
+
+**Monthly Usage Statistics**
+![Monthly Usage Statistics](http://i.imgur.com/PIlCMTR.png)
+
+**Device Details**
+![Device Usage Details](http://i.imgur.com/hg4tXA8.png)
