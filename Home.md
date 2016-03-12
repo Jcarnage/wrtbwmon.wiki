@@ -5,7 +5,7 @@
 **Bandwidth Monitoring for any given day**
 ![Bandwidth Monitoring Graph](http://i.imgur.com/jsKiyWN.png)
 
-**Network Daily Usage (X axis hidden) **
+**Network Daily Usage (X axis hidden)**
 ![Network Daily Usage](http://i.imgur.com/OBExjAR.png)
 
 **Monthly Usage Statistics**
