@@ -1,5 +1,9 @@
-Welcome to the wrtbwmon-netMonitor wiki!
+# Welcome to the wrtbwmon-netMonitor wiki!
 
-Below are samples of the various graphs that are available by the application.
+## Below are samples of the various graphs that are available by the application.
 
+**Bandwidth Monitoring for any given day**
 ![Bandwidth Monitoring Graph](http://i.imgur.com/jsKiyWN.png)
+
+**Network Daily Usage (X axis hidden) **
+![Network Daily Usage](http://i.imgur.com/OBExjAR.png)
